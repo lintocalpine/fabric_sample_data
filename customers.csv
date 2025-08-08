@@ -1,0 +1,6 @@
+CustomerID,FirstName,LastName,Email,Phone,City,State,JoinDate
+1001,Alice,Smith,alice@example.com,123-456-7890,New York,NY,2023-01-15
+1002,Bob,Johnson,bob@example.com,234-567-8901,Los Angeles,CA,2023-02-20
+1003,Charlie,Brown,charlie@example.com,345-678-9012,Chicago,IL,2023-03-25
+1004,Diana,Taylor,diana@example.com,456-789-0123,Houston,TX,2023-04-30
+1005,Ethan,Anderson,ethan@example.com,567-890-1234,Phoenix,AZ,2023-05-10

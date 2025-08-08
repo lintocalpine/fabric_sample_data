@@ -1,0 +1,6 @@
+employee_id,first_name,last_name,email,department_id,hire_date,salary
+101,Alice,Smith,alice@example.com,1,2022-05-10,60000
+102,Bob,Johnson,bob@example.com,2,2021-08-15,90000
+103,Charlie,Brown,charlie@example.com,2,2023-01-20,85000
+104,Diana,Taylor,diana@example.com,3,2020-11-05,75000
+105,Ethan,Anderson,ethan@example.com,1,2022-12-01,62000
